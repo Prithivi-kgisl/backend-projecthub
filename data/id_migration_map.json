@@ -1,0 +1,231 @@
+{
+  "proposals": {
+    "PROP-2026-0001": {
+      "newId": "SP-001",
+      "seq": 1,
+      "docId": "6b0406fef38b1ed59fdd946a"
+    },
+    "PROP-2026-0002": {
+      "newId": "SP-002",
+      "seq": 2,
+      "docId": "6b0406fef38b1ed59fdd9477"
+    },
+    "PROP-2026-0003": {
+      "newId": "SP-003",
+      "seq": 3,
+      "docId": "6b0406fef38b1ed59fdd9481"
+    },
+    "PROP-2026-0004": {
+      "newId": "SP-004",
+      "seq": 4,
+      "docId": "6b0406fff38b1ed59fdd948e"
+    },
+    "PROP-2026-0005": {
+      "newId": "SP-005",
+      "seq": 5,
+      "docId": "6b0406fff38b1ed59fdd9498"
+    },
+    "PROP-2026-0006": {
+      "newId": "SP-006",
+      "seq": 6,
+      "docId": "6b04070df38b1ed59fdd95ff"
+    },
+    "PROP-2026-0007": {
+      "newId": "SP-007",
+      "seq": 7,
+      "docId": "6b04070ef38b1ed59fdd9605"
+    },
+    "PROP-2026-0008": {
+      "newId": "SP-008",
+      "seq": 8,
+      "docId": "6b04070ef38b1ed59fdd960b"
+    },
+    "PROP-2026-0009": {
+      "newId": "SP-009",
+      "seq": 9,
+      "docId": "6b04070ef38b1ed59fdd9611"
+    },
+    "PROP-2026-0010": {
+      "newId": "SP-010",
+      "seq": 10,
+      "docId": "6b04070ef38b1ed59fdd9617"
+    },
+    "PROP-2026-0011": {
+      "newId": "SP-011",
+      "seq": 11,
+      "docId": "6b040715f38b1ed59fdd968f"
+    },
+    "PROP-2026-SELF": {
+      "newId": "SP-012",
+      "seq": 12,
+      "docId": "6b040716f38b1ed59fdd96b7"
+    },
+    "PROP-2026-0013": {
+      "newId": "SP-013",
+      "seq": 13,
+      "docId": "6b0408bca5903994c1a8541e"
+    },
+    "PROP-2026-0014": {
+      "newId": "SP-014",
+      "seq": 14,
+      "docId": "6b04093df407598980ffaf07"
+    },
+    "PROP-2026-0015": {
+      "newId": "SP-015",
+      "seq": 15,
+      "docId": "6b04097813c8fd50d56fb6ff"
+    },
+    "PROP-2026-0016": {
+      "newId": "SP-016",
+      "seq": 16,
+      "docId": "6b040b03989a130b688f0c9e"
+    },
+    "PROP-2026-0017": {
+      "newId": "SP-017",
+      "seq": 17,
+      "docId": "6b040b03989a130b688f0ca8"
+    },
+    "PROP-2026-0018": {
+      "newId": "SP-018",
+      "seq": 18,
+      "docId": "6b040b04989a130b688f0cb3"
+    },
+    "PROP-2026-0019": {
+      "newId": "SP-019",
+      "seq": 19,
+      "docId": "6b040b04989a130b688f0cc1"
+    },
+    "PROP-2026-0020": {
+      "newId": "SP-020",
+      "seq": 20,
+      "docId": "6b040b04989a130b688f0ccc"
+    },
+    "PROP-2026-0021": {
+      "newId": "SP-021",
+      "seq": 21,
+      "docId": "6b040b06989a130b688f0d0d"
+    },
+    "PROP-2026-0022": {
+      "newId": "SP-022",
+      "seq": 22,
+      "docId": "6b040b07989a130b688f0d19"
+    },
+    "PROP-2026-0023": {
+      "newId": "SP-023",
+      "seq": 23,
+      "docId": "6b040b07989a130b688f0d24"
+    },
+    "PROP-2026-0024": {
+      "newId": "SP-024",
+      "seq": 24,
+      "docId": "6b040b07989a130b688f0d2d"
+    },
+    "PROP-2026-0025": {
+      "newId": "SP-025",
+      "seq": 25,
+      "docId": "6b040b07989a130b688f0d38"
+    },
+    "PROP-2026-0026": {
+      "newId": "SP-026",
+      "seq": 26,
+      "docId": "6b040b17989a130b688f0e16"
+    },
+    "PROP-2026-0027": {
+      "newId": "SP-027",
+      "seq": 27,
+      "docId": "6b040b17989a130b688f0e1c"
+    },
+    "PROP-2026-0028": {
+      "newId": "SP-028",
+      "seq": 28,
+      "docId": "6b040b18989a130b688f0e22"
+    },
+    "PROP-2026-0029": {
+      "newId": "SP-029",
+      "seq": 29,
+      "docId": "6b040b18989a130b688f0e28"
+    },
+    "PROP-2026-0030": {
+      "newId": "SP-030",
+      "seq": 30,
+      "docId": "6b040b19989a130b688f0e2e"
+    },
+    "PROP-2026-0032": {
+      "newId": "SP-031",
+      "seq": 31,
+      "docId": "6b040b20989a130b688f0edf"
+    },
+    "PROP-2026-0033": {
+      "newId": "SP-032",
+      "seq": 32,
+      "docId": "6b040b20989a130b688f0ee5"
+    },
+    "PROP-2026-0034": {
+      "newId": "SP-033",
+      "seq": 33,
+      "docId": "6b040b20989a130b688f0eeb"
+    },
+    "PROP-2026-0035": {
+      "newId": "SP-034",
+      "seq": 34,
+      "docId": "6b040b21989a130b688f0ef0"
+    },
+    "PROP-2026-0036": {
+      "newId": "SP-035",
+      "seq": 35,
+      "docId": "6b040b40989a130b688f0f63"
+    },
+    "PROP-2026-0037": {
+      "newId": "SP-036",
+      "seq": 36,
+      "docId": "6b040b4a989a130b688f0f8d"
+    },
+    "PROP-2026-0038": {
+      "newId": "SP-037",
+      "seq": 37,
+      "docId": "6b040b70989a130b688f0fb7"
+    },
+    "PROP-2026-0039": {
+      "newId": "SP-038",
+      "seq": 38,
+      "docId": "6b040d07989a130b688f12ab"
+    },
+    "PROP-2026-0040": {
+      "newId": "SP-039",
+      "seq": 39,
+      "docId": "6b04360dab410a7a14786769"
+    },
+    "PROP-2026-0041": {
+      "newId": "SP-040",
+      "seq": 40,
+      "docId": "6b05237bd6b0bbc4ea33fe7c"
+    },
+    "PROP-2026-0042": {
+      "newId": "SP-041",
+      "seq": 41,
+      "docId": "6b0670f2cc930067dad112d2"
+    }
+  },
+  "statements": {
+    "PS-2026-0001": {
+      "newId": "PS-001",
+      "seq": 1,
+      "docId": "6b040714f38b1ed59fdd9683"
+    },
+    "PS-2026-0002": {
+      "newId": "PS-002",
+      "seq": 2,
+      "docId": "6b0408bba5903994c1a8540e"
+    },
+    "PS-2026-0003": {
+      "newId": "PS-003",
+      "seq": 3,
+      "docId": "6b04093cf407598980ffaef8"
+    },
+    "PS-2026-0004": {
+      "newId": "PS-004",
+      "seq": 4,
+      "docId": "6b04097713c8fd50d56fb6ed"
+    }
+  }
+}
