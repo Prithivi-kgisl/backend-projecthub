@@ -1,4 +1,5 @@
 import express from 'express';
+import mongoose from 'mongoose';
 import authRoutes from '../modules/auth/authRoutes.js';
 import userRoutes from '../modules/users/userRoutes.js';
 import departmentRoutes from '../modules/departments/departmentRoutes.js';
@@ -20,11 +21,13 @@ const router = express.Router();
 
 // Health check
 router.get('/health', (req, res) => {
+  const isConnected = mongoose.connection.readyState === 1;
   res.json({
     success: true,
     message: 'ProjectHub API v1 is operational',
     timestamp: new Date().toISOString(),
     version: '1.0.0',
+    db: isConnected ? 'connected' : 'disconnected',
   });
 });
 

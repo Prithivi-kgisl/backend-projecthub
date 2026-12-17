@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import path from 'path';
 import bcrypt from 'bcryptjs';
 import dotenv from 'dotenv';
 import { connectDB, disconnectDB } from '../config/db.js';
@@ -35,6 +36,9 @@ import {
 dotenv.config();
 
 export const seedDatabase = async (options = {}) => {
+  if (process.env.NODE_ENV === 'production') {
+    throw new Error('[seed:demo] Refusing to run demo seed when NODE_ENV=production.');
+  }
   const { disconnectOnFinish = true } = options;
   console.log('[Seed] Starting database seed process...');
   if (mongoose.connection.readyState !== 1) {
@@ -637,10 +641,20 @@ export const seedDatabase = async (options = {}) => {
   }
 };
 
-// If run directly via node seed.js
-if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, '/')}`) {
-  seedDatabase().catch((err) => {
-    console.error('[Seed] Error during database seeding:', err);
+// If run directly via node src/database/seed.js
+if (process.argv[1] && import.meta.url === `file:///${path.resolve(process.argv[1]).replace(/\\/g, '/')}`) {
+  if (process.env.NODE_ENV === 'production') {
+    console.error('[seed:demo] Refusing to run demo seed in production (NODE_ENV=production).');
     process.exit(1);
+  }
+  if (!process.argv.includes('--confirm')) {
+    console.error('[seed:demo] Refusing to wipe and seed demo data without --confirm.');
+    console.error('[seed:demo] Usage: npm run seed:demo -- --confirm');
+    process.exit(1);
+  }
+
+  seedDatabase().catch((err) => {
+    console.error('[Seed] Error during database seeding:', err.message);
+    disconnectDB().catch(() => {}).finally(() => process.exit(1));
   });
 }

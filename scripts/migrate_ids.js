@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
 import path from 'path';
-import fs from 'fs';
+import { maskMongoUri, validateMongoUri } from '../src/config/db.js';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -14,8 +14,12 @@ import { ProblemStatement } from '../src/models/ProblemStatement.js';
 import { Counter } from '../src/models/Counter.js';
 
 async function migrate() {
-  const mongoUri = process.env.MONGODB_URI || 'mongodb://localhost:27017/zoho_projects';
-  console.log('Connecting to MongoDB at:', mongoUri.replace(/\/\/.*@/, '//***:***@'));
+  const mongoUri = process.env.MONGODB_URI;
+  if (!validateMongoUri(mongoUri)) {
+    console.error('MONGODB_URI is missing or invalid. Set it in server/.env');
+    process.exit(1);
+  }
+  console.log('Connecting to MongoDB at:', maskMongoUri(mongoUri));
   await mongoose.connect(mongoUri);
 
   const isDryRun = process.argv.includes('--dry-run');

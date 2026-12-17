@@ -3,6 +3,7 @@ import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import morgan from 'morgan';
 import dotenv from 'dotenv';
+import mongoose from 'mongoose';
 import { errorHandler } from './middleware/errorHandler.js';
 import apiRouter from './routes/index.js';
 import { requestIdMiddleware } from './utils/logger.js';
@@ -39,6 +40,21 @@ app.use(cors({
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
 }));
+
+// Runtime database availability guard for API routes (exempts /api/v1/health)
+app.use('/api', (req, res, next) => {
+  const normalizedPath = (req.originalUrl || '').split('?')[0].replace(/\/+$/, '');
+  if (normalizedPath === '/api/v1/health') {
+    return next();
+  }
+  if (mongoose.connection.readyState !== 1) {
+    return res.status(503).json({
+      success: false,
+      message: 'Database unavailable. Please try again shortly.',
+    });
+  }
+  return next();
+});
 
 // API v1 routes
 app.use('/api/v1', apiRouter);
